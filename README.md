@@ -1,6 +1,6 @@
 ## Hi I'm Abdulmalik 
 # 💫 About Me:
-🛠 I’m currently working on expanding Sirius, my company specializing in websites, eCommerce, hosting, and digital solutions. I’m also building faceless tech news content using AI.<br><br>🤝 I’m looking to collaborate on web development, UI/UX design, AI-driven content creation, and innovative digital solutions.<br><br>📌 I’m seeking help with scaling my business, refining automation for content creation, and optimizing growth strategies.<br><br>🌱 I’m currently learning Python for automation and business development strategies.<br><br>💬 Ask me about web development, UI/UX design, AI content creation, and business growth.<br><br>⚡ Fun fact: I love merging tech, design, and AI to create seamless digital experiences!
+🛠 I’m currently working on expanding Kewsign, my company specializing in websites, eCommerce, hosting, and digital solutions. I’m also building faceless tech news content using AI.<br><br>🤝 I’m looking to collaborate on web development, UI/UX design, AI-driven content creation, and innovative digital solutions.<br><br>📌 I’m seeking help with scaling my business, refining automation for content creation, and optimizing growth strategies.<br><br>🌱 I’m currently learning Python for automation and business development strategies.<br><br>💬 Ask me about web development, UI/UX design, AI content creation, and business growth.<br><br>⚡ Fun fact: I love merging tech, design, and AI to create seamless digital experiences!
 
 
 ## 🌐 Socials:
