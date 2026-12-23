@@ -11,6 +11,7 @@
 ---
 
 ### 🚀 Shipped Products & Platforms
+- **Aulaqi Specialized Medical Laboratories — Digital Platform** — Integrated medical web platform (`Next.js 16`, `React 19`, `TypeScript`, `Tailwind CSS v4`, `Supabase PostgreSQL & RLS`) with an interactive 1,600+ test & package booking catalog, home-collection scheduling, secure PDF results portal, and a centralized 6-role RBAC admin dashboard · **[Live Preview ↗](https://alaulaqi-website.vercel.app/)**
 - **[Belmenu](https://belmenu.com)** — Multi-tenant digital menu & loyalty Wallet SaaS for cafés and restaurants (`*.belmenu.com` subdomains, Wallet stamp cards, cashier scanner, staff accounts & brand identity).
 - **[Hemma (همّة)](https://hemmaapp.vercel.app)** — Bilingual AI fitness & nutrition PWA built with Next.js, TypeScript, Supabase & Gemini Vision/Coach.
 - **[Aoun (عَوْن)](https://aounapp.vercel.app)** — Distraction-free Flutter mobile app for daily Quran wird, offline Uthmani Mushaf/tafsir & group memorization (`v1.3.0`).
