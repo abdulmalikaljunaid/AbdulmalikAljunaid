@@ -1,9 +1,9 @@
-# Hi, I'm Abdulmalek Algunaid 👋
+# Hi, I'm Abdulmalek Al-Gunaid 👋
 
 **Web & Mobile App Developer · Digital Product & Brand Identity Designer**  
 *On one desk, code is written and visual identities are drawn — from data architecture and backend APIs to shipped interfaces and brand systems.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--abdulmalik.vercel.app-151413?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-abdulmalik.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gunaid.me-151413?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gunaid.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdualmalik-aljunaid)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/abdulmalik_aljunaid)
 [![Email](https://img.shields.io/badge/Email-B5643B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aboodaljunaid@gmail.com)
